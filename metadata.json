@@ -1,0 +1,6 @@
+{
+  "name": "iPhone — 2026 Ecosystem & Pre-Order Studio",
+  "description": "Explore the 2026 iPhone lineup including iPhone 18 Pro and foldable iPhone Duo, trace 19 years of evolution from 2007 to 2026, compare models side-by-side, and configure your pre-order.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
